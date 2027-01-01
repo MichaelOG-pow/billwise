@@ -6,7 +6,7 @@ BillWise is a Gemini-powered bill analyst for US households. Upload utility bill
 
 Built by Michael J for *Build the future with the Gemini API: New Year Virtual Hackathon* (Google DeepMind + Cerebral Valley), January 2027.
 
-- **Live app:** https://billwise.onrender.com
+- **Live app:** https://billwise-l07x.onrender.com
 - **Code:** https://github.com/MichaelOG-pow/billwise
 
 ![BillWise savings plan with the source bill beside it](docs/screens/02-results-plan.png)
