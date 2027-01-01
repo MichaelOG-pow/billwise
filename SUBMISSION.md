@@ -2,13 +2,13 @@
 
 Event: Build the future with the Gemini API: New Year Virtual Hackathon (Google DeepMind + Cerebral Valley)
 Deadline: Sunday, January 10, 2027, 11:59 PM PT (Monday, January 11, 2027, 8:59 AM WAT)
-Status: DRAFT. Nothing has been submitted. The demo video has not been recorded yet.
+Status: DRAFT. Nothing has been submitted. The demo video is recorded but not uploaded.
 
 ## Links
 
 - Live app: https://billwise-l07x.onrender.com
 - Public repo: https://github.com/MichaelOG-pow/billwise
-- Demo video: not recorded yet (needs 60–120 s, English, YouTube/Vimeo/Loom)
+- Demo video: recorded locally at /workspace/billwise/demo/billwise-demo.mp4 (about 99 s, English voiceover, visible cursor). Not uploaded yet; it needs a public YouTube, Vimeo, or Loom link.
 
 ## Project title and pitch (max 160 characters)
 
@@ -36,7 +36,7 @@ Next, Gemini acts as a savings planner using function calling. It receives the e
 
 Gemini does not verify itself. Code recomputes the bill arithmetic and every savings figure, and flags disagreements with the printed bill or with the figures in Gemini's plan.
 
-In local testing on the four sample bills, one analysis made 7 Gemini calls (4 extractions, 2 planner turns, 1 structured plan) and took about 30 seconds.
+On the live Render app, one analysis of the four sample bills made 7 Gemini calls to gemini-3.1-flash-lite (4 extractions, 2 planner turns, 1 structured plan) and took about 33 seconds. It flagged unusual jumps on all four bills and priced five savings actions at $228.36 per month in total, and every savings figure Gemini put in the plan matched the independent recomputation.
 
 Disclosures: no starter templates were used. Open-source packages: Express, Multer, express-rate-limit, PDFKit, and PDF.js. Hosting: Render. The four sample bills are fictional and were generated for this demo. No local Gemma features and no other third-party APIs are used.
 
