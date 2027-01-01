@@ -1,0 +1,1671 @@
+{
+ "bills": [
+  {
+   "utility_type": "electric",
+   "provider": {
+    "value": "Lone Star Electric Cooperative",
+    "citation": {
+     "quote": "Lone Star Electric Cooperative",
+     "box_2d": [
+      58,
+      133,
+      81,
+      525
+     ],
+     "page": 1
+    }
+   },
+   "customer_name": {
+    "value": "Jordan Harper",
+    "citation": {
+     "quote": "Jordan Harper",
+     "box_2d": [
+      173,
+      80,
+      185,
+      175
+     ],
+     "page": 1
+    }
+   },
+   "service_address": {
+    "value": "1842 Maple Ridge Drive\nAustin, TX 78745",
+    "citation": {
+     "quote": "1842 Maple Ridge Drive\nAustin, TX 78745",
+     "box_2d": [
+      191,
+      80,
+      220,
+      238
+     ],
+     "page": 1
+    }
+   },
+   "account_number": {
+    "value": "4481-2093-77",
+    "citation": {
+     "quote": "4481-2093-77",
+     "box_2d": [
+      95,
+      843,
+      107,
+      935
+     ],
+     "page": 1
+    }
+   },
+   "statement_date": {
+    "value": "December 21, 2026",
+    "citation": {
+     "quote": "December 21, 2026",
+     "box_2d": [
+      78,
+      827,
+      90,
+      935
+     ],
+     "page": 1
+    }
+   },
+   "period_start": {
+    "value": "Nov 18, 2026",
+    "citation": {
+     "quote": "Nov 18, 2026",
+     "box_2d": [
+      173,
+      375,
+      185,
+      462
+     ],
+     "page": 1
+    }
+   },
+   "period_end": {
+    "value": "Dec 17, 2026",
+    "citation": {
+     "quote": "Dec 17, 2026",
+     "box_2d": [
+      173,
+      479,
+      185,
+      566
+     ],
+     "page": 1
+    }
+   },
+   "billing_days": {
+    "value": 30,
+    "citation": {
+     "quote": "30\ndays",
+     "box_2d": [
+      173,
+      375,
+      202,
+      591
+     ],
+     "page": 1
+    }
+   },
+   "usage": {
+    "value": 1842,
+    "unit": "kWh",
+    "citation": {
+     "quote": "1,842",
+     "box_2d": [
+      338,
+      889,
+      350,
+      925
+     ],
+     "page": 1
+    }
+   },
+   "previous_usage": {
+    "value": 1210,
+    "unit": "kWh",
+    "citation": {
+     "quote": "1,210 kWh last period",
+     "box_2d": [
+      821,
+      475,
+      833,
+      610
+     ],
+     "page": 1
+    }
+   },
+   "meter_previous_reading": {
+    "value": 48210,
+    "citation": {
+     "quote": "48,210",
+     "box_2d": [
+      338,
+      194,
+      350,
+      240
+     ],
+     "page": 1
+    }
+   },
+   "meter_current_reading": {
+    "value": 50052,
+    "citation": {
+     "quote": "50,052",
+     "box_2d": [
+      338,
+      413,
+      350,
+      458
+     ],
+     "page": 1
+    }
+   },
+   "line_items": [
+    {
+     "description": "Customer Charge",
+     "amount": 12.5,
+     "kind": "fixed",
+     "citation": {
+      "quote": "Customer Charge $12.50",
+      "box_2d": [
+       425,
+       74,
+       438,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-0-li-0"
+    },
+    {
+     "description": "Energy Charge",
+     "quantity": 1842,
+     "quantity_unit": "kWh",
+     "rate": 0.1184,
+     "rate_unit": "$0.11840/kWh",
+     "rate_per": 1,
+     "amount": 218.09,
+     "kind": "usage",
+     "citation": {
+      "quote": "Energy Charge 1,842 kWh $0.11840/kWh $218.09",
+      "box_2d": [
+       451,
+       74,
+       463,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-0-li-1"
+    },
+    {
+     "description": "Fuel Cost Adjustment",
+     "quantity": 1842,
+     "quantity_unit": "kWh",
+     "rate": 0.021,
+     "rate_unit": "$0.02100/kWh",
+     "rate_per": 1,
+     "amount": 38.68,
+     "kind": "usage",
+     "citation": {
+      "quote": "Fuel Cost Adjustment 1,842 kWh $0.02100/kWh $38.68",
+      "box_2d": [
+       476,
+       74,
+       489,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-0-li-2"
+    },
+    {
+     "description": "Delivery Charge",
+     "quantity": 1842,
+     "quantity_unit": "kWh",
+     "rate": 0.0412,
+     "rate_unit": "$0.04120/kWh",
+     "rate_per": 1,
+     "amount": 75.89,
+     "kind": "usage",
+     "citation": {
+      "quote": "Delivery Charge 1,842 kWh $0.04120/kWh $75.89",
+      "box_2d": [
+       502,
+       74,
+       514,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-0-li-3"
+    },
+    {
+     "description": "City and State Sales Tax (6.25%)",
+     "amount": 21.57,
+     "kind": "tax",
+     "citation": {
+      "quote": "City and State Sales Tax (6.25%) $21.57",
+      "box_2d": [
+       552,
+       74,
+       564,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-0-li-4"
+    }
+   ],
+   "subtotal": {
+    "value": 345.16,
+    "citation": {
+     "quote": "Subtotal $345.16",
+     "box_2d": [
+      527,
+      74,
+      539,
+      925
+     ],
+     "page": 1
+    }
+   },
+   "tax_amount": {
+    "value": 21.57,
+    "citation": {
+     "quote": "$21.57",
+     "box_2d": [
+      552,
+      883,
+      564
+     ],
+     "page": 1
+    }
+   },
+   "tax_rate_percent": {
+    "value": 6.25,
+    "citation": {
+     "quote": "6.25%",
+     "box_2d": [
+      552,
+      245,
+      564
+     ],
+     "page": 1
+    }
+   },
+   "total_due": {
+    "value": 366.73,
+    "citation": {
+     "quote": "$366.73",
+     "box_2d": [
+      166,
+      669,
+      196,
+      803
+     ],
+     "page": 1
+    }
+   },
+   "due_date": {
+    "value": "January 12, 2027",
+    "citation": {
+     "quote": "January 12, 2027",
+     "box_2d": [
+      200,
+      740,
+      212,
+      854
+     ],
+     "page": 1
+    }
+   },
+   "history": [
+    {
+     "label": "Jul 2026",
+     "value": 980
+    },
+    {
+     "label": "Aug 2026",
+     "value": 1120
+    },
+    {
+     "label": "Sep 2026",
+     "value": 1040
+    },
+    {
+     "label": "Oct 2026",
+     "value": 890
+    },
+    {
+     "label": "Nov 2026",
+     "value": 1210
+    },
+    {
+     "label": "Dec 2026",
+     "value": 1842
+    }
+   ],
+   "history_citation": {
+    "quote": "Electric Usage History (kWh)\n980\n1,120 1,040\n890\n1,210\n1,842\nJul 2026 Aug 2026 Sep 2026 Oct 2026 Nov 2026 Dec 2026",
+    "box_2d": [
+     618,
+     64,
+     776,
+     935
+    ],
+    "page": 1
+   },
+   "notices": [
+    {
+     "text": "Your electricity use this period was 1,842 kWh, compared with 1,210 kWh last period. Questions? Call member services at 1-800-555-0142.",
+     "citation": {
+      "quote": "Your electricity use this period was 1,842 kWh, compared with 1,210 kWh last period. Questions? Call member services at 1-800-555-0142.",
+      "box_2d": [
+       821,
+       84,
+       849,
+       917
+      ],
+      "page": 1
+     }
+    }
+   ],
+   "id": "bill-0",
+   "doc_index": 0,
+   "source_name": "electric-bill.pdf"
+  },
+  {
+   "utility_type": "gas",
+   "provider": {
+    "value": "Pecan Valley Gas",
+    "citation": {
+     "quote": "Pecan Valley Gas",
+     "box_2d": [
+      56,
+      131,
+      77,
+      352
+     ],
+     "page": 1
+    }
+   },
+   "customer_name": {
+    "value": "Jordan Harper",
+    "citation": {
+     "quote": "Jordan Harper",
+     "box_2d": [
+      193,
+      80,
+      206,
+      175
+     ],
+     "page": 1
+    }
+   },
+   "service_address": {
+    "value": "1842 Maple Ridge Drive\nAustin, TX 78745",
+    "citation": {
+     "quote": "1842 Maple Ridge Drive\nAustin, TX 78745",
+     "box_2d": [
+      211,
+      79,
+      241,
+      238
+     ],
+     "page": 1
+    }
+   },
+   "account_number": {
+    "value": "77-204518-3",
+    "citation": {
+     "quote": "77-204518-3",
+     "box_2d": [
+      116,
+      851,
+      128,
+      935
+     ],
+     "page": 1
+    }
+   },
+   "statement_date": {
+    "value": "2026-12-23",
+    "citation": {
+     "quote": "December 23, 2026",
+     "box_2d": [
+      100,
+      828,
+      111,
+      935
+     ],
+     "page": 1
+    }
+   },
+   "period_start": {
+    "value": "2026-11-20",
+    "citation": {
+     "quote": "Nov 20, 2026",
+     "box_2d": [
+      193,
+      375,
+      206,
+      462
+     ],
+     "page": 1
+    }
+   },
+   "period_end": {
+    "value": "2026-12-19",
+    "citation": {
+     "quote": "Dec 19, 2026",
+     "box_2d": [
+      193,
+      479,
+      206,
+      566
+     ],
+     "page": 1
+    }
+   },
+   "billing_days": {
+    "value": 30,
+    "citation": {
+     "quote": "30\ndays",
+     "box_2d": [
+      193,
+      375,
+      224,
+      591
+     ],
+     "page": 1
+    }
+   },
+   "usage": {
+    "value": 78,
+    "unit": "therms",
+    "citation": {
+     "quote": "78",
+     "box_2d": [
+      341,
+      909,
+      353,
+      925
+     ],
+     "page": 1
+    }
+   },
+   "meter_previous_reading": {
+    "value": 6412,
+    "citation": {
+     "quote": "6,412",
+     "box_2d": [
+      341,
+      315,
+      353,
+      352
+     ],
+     "page": 1
+    }
+   },
+   "meter_current_reading": {
+    "value": 6487,
+    "citation": {
+     "quote": "6,487",
+     "box_2d": [
+      341,
+      511,
+      353,
+      548
+     ],
+     "page": 1
+    }
+   },
+   "line_items": [
+    {
+     "description": "Monthly Customer Charge",
+     "amount": 18,
+     "kind": "fixed",
+     "citation": {
+      "quote": "Monthly Customer Charge $18.00",
+      "box_2d": [
+       429,
+       74,
+       441,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-1-li-0"
+    },
+    {
+     "description": "Gas Supply Charge",
+     "quantity": 78,
+     "quantity_unit": "therms",
+     "rate": 1.084,
+     "rate_unit": "$1.0840/therm",
+     "rate_per": 1,
+     "amount": 84.55,
+     "kind": "usage",
+     "citation": {
+      "quote": "Gas Supply Charge 78 therms $1.0840/therm $84.55",
+      "box_2d": [
+       454,
+       74,
+       467,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-1-li-1"
+    },
+    {
+     "description": "Distribution Charge",
+     "quantity": 78,
+     "quantity_unit": "therms",
+     "rate": 0.416,
+     "rate_unit": "$0.4160/therm",
+     "rate_per": 1,
+     "amount": 32.45,
+     "kind": "usage",
+     "citation": {
+      "quote": "Distribution Charge 78 therms $0.4160/therm $32.45",
+      "box_2d": [
+       480,
+       74,
+       493,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-1-li-2"
+    },
+    {
+     "description": "Sales Tax (6.25%)",
+     "amount": 8.44,
+     "kind": "tax",
+     "citation": {
+      "quote": "Sales Tax (6.25%) $8.44",
+      "box_2d": [
+       530,
+       74,
+       542,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-1-li-3"
+    }
+   ],
+   "subtotal": {
+    "value": 135,
+    "citation": {
+     "quote": "$135.00",
+     "box_2d": [
+      505,
+      877,
+      517,
+      925
+     ],
+     "page": 1
+    }
+   },
+   "tax_amount": {
+    "value": 8.44,
+    "citation": {
+     "quote": "$8.44",
+     "box_2d": [
+      530,
+      888,
+      542,
+      925
+     ],
+     "page": 1
+    }
+   },
+   "tax_rate_percent": {
+    "value": 6.25,
+    "citation": {
+     "quote": "6.25%",
+     "box_2d": [
+      530,
+      151,
+      542,
+      193
+     ],
+     "page": 1
+    }
+   },
+   "total_due": {
+    "value": 143.44,
+    "citation": {
+     "quote": "$143.44",
+     "box_2d": [
+      188,
+      670,
+      216,
+      804
+     ],
+     "page": 1
+    }
+   },
+   "previous_bill_total": {
+    "value": 0,
+    "citation": {
+     "quote": "$0.00",
+     "box_2d": [
+      247,
+      498,
+      259,
+      534
+     ],
+     "page": 1
+    }
+   },
+   "due_date": {
+    "value": "2027-01-14",
+    "citation": {
+     "quote": "January 14, 2027",
+     "box_2d": [
+      220,
+      738,
+      232,
+      854
+     ],
+     "page": 1
+    }
+   },
+   "history": [
+    {
+     "label": "Jul 2026",
+     "value": 8,
+     "unit": "therms"
+    },
+    {
+     "label": "Aug 2026",
+     "value": 7,
+     "unit": "therms"
+    },
+    {
+     "label": "Sep 2026",
+     "value": 9,
+     "unit": "therms"
+    },
+    {
+     "label": "Oct 2026",
+     "value": 18,
+     "unit": "therms"
+    },
+    {
+     "label": "Nov 2026",
+     "value": 44,
+     "unit": "therms"
+    },
+    {
+     "label": "Dec 2026",
+     "value": 78,
+     "unit": "therms"
+    }
+   ],
+   "history_citation": {
+    "quote": "Jul 2026 Aug 2026 Sep 2026 Oct 2026 Nov 2026 Dec 2026",
+    "box_2d": [
+     636,
+     101,
+     755,
+     898
+    ],
+    "page": 1
+   },
+   "notices": [
+    {
+     "text": "Heating season tip: a programmable thermostat and sealed windows can reduce gas use. Last period you used 44 therms.",
+     "citation": {
+      "quote": "Heating season tip: a programmable thermostat and sealed windows can reduce gas use. Last period you used 44 therms.",
+      "box_2d": [
+       800,
+       84,
+       811,
+       848
+      ],
+      "page": 1
+     }
+    }
+   ],
+   "id": "bill-1",
+   "doc_index": 1,
+   "source_name": "gas-bill.pdf"
+  },
+  {
+   "utility_type": "water",
+   "provider": {
+    "value": "Colorado Bend Water Utility",
+    "citation": {
+     "quote": "Colorado Bend Water Utility",
+     "box_2d": [
+      88,
+      195,
+      112,
+      510
+     ],
+     "page": 1
+    }
+   },
+   "customer_name": {
+    "value": "Jordan Harper",
+    "citation": {
+     "quote": "Jordan Harper",
+     "box_2d": [
+      191,
+      144,
+      203,
+      228
+     ],
+     "page": 1
+    }
+   },
+   "service_address": {
+    "value": "1842 Maple Ridge Drive\nAustin, TX 78745",
+    "citation": {
+     "quote": "1842 Maple Ridge Drive\nAustin, TX 78745",
+     "box_2d": [
+      207,
+      142,
+      236,
+      282
+     ],
+     "page": 1
+    }
+   },
+   "account_number": {
+    "value": "310-88421",
+    "citation": {
+     "quote": "310-88421",
+     "box_2d": [
+      139,
+      837,
+      153,
+      899
+     ],
+     "page": 1
+    }
+   },
+   "statement_date": {
+    "value": "December 18, 2026",
+    "citation": {
+     "quote": "December 18, 2026",
+     "box_2d": [
+      123,
+      790,
+      137,
+      900
+     ],
+     "page": 1
+    }
+   },
+   "period_start": {
+    "value": "Nov 15, 2026",
+    "citation": {
+     "quote": "Nov 15, 2026",
+     "box_2d": [
+      198,
+      403,
+      211,
+      481
+     ],
+     "page": 1
+    }
+   },
+   "period_end": {
+    "value": "Dec 14, 2026",
+    "citation": {
+     "quote": "Dec 14, 2026",
+     "box_2d": [
+      201,
+      495,
+      214,
+      572
+     ],
+     "page": 1
+    }
+   },
+   "billing_days": {
+    "value": 30,
+    "citation": {
+     "quote": "30 days",
+     "box_2d": [
+      203,
+      403,
+      226,
+      594
+     ],
+     "page": 1
+    }
+   },
+   "usage": {
+    "value": 9400,
+    "unit": "gallons",
+    "citation": {
+     "quote": "9,400",
+     "box_2d": [
+      337,
+      665,
+      352,
+      698
+     ],
+     "page": 1
+    }
+   },
+   "previous_usage": {
+    "value": 6200,
+    "unit": "gallons",
+    "citation": {
+     "quote": "6,200",
+     "box_2d": [
+      343,
+      849,
+      358,
+      881
+     ],
+     "page": 1
+    }
+   },
+   "meter_previous_reading": {
+    "value": 1204300,
+    "citation": {
+     "quote": "1,204,300",
+     "box_2d": [
+      330,
+      319,
+      342,
+      377
+     ],
+     "page": 1
+    }
+   },
+   "meter_current_reading": {
+    "value": 1213700,
+    "citation": {
+     "quote": "1,213,700",
+     "box_2d": [
+      334,
+      480,
+      347,
+      538
+     ],
+     "page": 1
+    }
+   },
+   "line_items": [
+    {
+     "description": "Water Base Charge",
+     "amount": 22,
+     "kind": "fixed",
+     "citation": {
+      "quote": "Water Base Charge $22.00",
+      "box_2d": [
+       404,
+       128,
+       426,
+       878
+      ],
+      "page": 1
+     },
+     "id": "bill-2-li-0"
+    },
+    {
+     "description": "Water Tier 1 (first 5,000 gal)",
+     "quantity": 5000,
+     "quantity_unit": "gal",
+     "rate": 4.1,
+     "rate_unit": "$4.10 per 1,000 gal",
+     "rate_per": 1000,
+     "amount": 20.5,
+     "kind": "usage",
+     "citation": {
+      "quote": "Water Tier 1 (first 5,000 gal) 5,000 gal $4.10 per 1,000 gal $20.50",
+      "box_2d": [
+       427,
+       127,
+       458,
+       878
+      ],
+      "page": 1
+     },
+     "id": "bill-2-li-1"
+    },
+    {
+     "description": "Water Tier 2 (over 5,000 gal)",
+     "quantity": 4400,
+     "quantity_unit": "gal",
+     "rate": 6.8,
+     "rate_unit": "$6.80 per 1,000 gal",
+     "rate_per": 1000,
+     "amount": 29.92,
+     "kind": "usage",
+     "citation": {
+      "quote": "Water Tier 2 (over 5,000 gal) 4,400 gal $6.80 per 1,000 gal $29.92",
+      "box_2d": [
+       449,
+       126,
+       480,
+       878
+      ],
+      "page": 1
+     },
+     "id": "bill-2-li-2"
+    },
+    {
+     "description": "Wastewater Charge",
+     "quantity": 9400,
+     "quantity_unit": "gal",
+     "rate": 5.2,
+     "rate_unit": "$5.20 per 1,000 gal",
+     "rate_per": 1000,
+     "amount": 48.88,
+     "kind": "usage",
+     "citation": {
+      "quote": "Wastewater Charge 9,400 gal $5.20 per 1,000 gal $48.88",
+      "box_2d": [
+       472,
+       125,
+       503,
+       878
+      ],
+      "page": 1
+     },
+     "id": "bill-2-li-3"
+    },
+    {
+     "description": "Stormwater Fee",
+     "amount": 6.5,
+     "kind": "fee",
+     "citation": {
+      "quote": "Stormwater Fee $6.50",
+      "box_2d": [
+       497,
+       125,
+       518,
+       874
+      ],
+      "page": 1
+     },
+     "id": "bill-2-li-4"
+    }
+   ],
+   "total_due": {
+    "value": 127.8,
+    "citation": {
+     "quote": "$127.80",
+     "box_2d": [
+      203,
+      663,
+      229,
+      780
+     ],
+     "page": 1
+    }
+   },
+   "due_date": {
+    "value": "January 8, 2027",
+    "citation": {
+     "quote": "January 8, 2027",
+     "box_2d": [
+      232,
+      724,
+      246,
+      816
+     ],
+     "page": 1
+    }
+   },
+   "history": [
+    {
+     "label": "Jul 2026",
+     "value": 7100
+    },
+    {
+     "label": "Aug 2026",
+     "value": 7400
+    },
+    {
+     "label": "Sep 2026",
+     "value": 6800
+    },
+    {
+     "label": "Oct 2026",
+     "value": 6400
+    },
+    {
+     "label": "Nov 2026",
+     "value": 6200
+    },
+    {
+     "label": "Dec 2026",
+     "value": 9400
+    }
+   ],
+   "history_citation": {
+    "quote": "Water Usage History (gallons)",
+    "box_2d": [
+     559,
+     114,
+     575,
+     327
+    ],
+    "page": 1
+   },
+   "notices": [
+    {
+     "text": "Your water use rose to 9,400 gallons this period from 6,200 gallons last period. Continuous use can indicate a leak.",
+     "citation": {
+      "quote": "Your water use rose to 9,400 gallons this period from 6,200 gallons last period. Continuous use can indicate a leak.",
+      "box_2d": [
+       743,
+       122,
+       764,
+       750
+      ],
+      "page": 1
+     }
+    }
+   ],
+   "id": "bill-2",
+   "doc_index": 2,
+   "source_name": "water-bill-photo.jpg"
+  },
+  {
+   "utility_type": "internet",
+   "provider": {
+    "value": "Bluebonnet Fiber",
+    "citation": {
+     "quote": "Bluebonnet Fiber",
+     "box_2d": [
+      58,
+      133,
+      78,
+      355
+     ],
+     "page": 1
+    }
+   },
+   "customer_name": {
+    "value": "Jordan Harper",
+    "citation": {
+     "quote": "Jordan Harper",
+     "box_2d": [
+      173,
+      80,
+      185,
+      175
+     ],
+     "page": 1
+    }
+   },
+   "service_address": {
+    "value": "1842 Maple Ridge Drive\nAustin, TX 78745",
+    "citation": {
+     "quote": "1842 Maple Ridge Drive\nAustin, TX 78745",
+     "box_2d": [
+      190,
+      80,
+      220,
+      238
+     ],
+     "page": 1
+    }
+   },
+   "account_number": {
+    "value": "BF-6602319",
+    "citation": {
+     "quote": "BF-6602319",
+     "box_2d": [
+      96,
+      854,
+      107,
+      935
+     ],
+     "page": 1
+    }
+   },
+   "statement_date": {
+    "value": "December 1, 2026",
+    "citation": {
+     "quote": "December 1, 2026",
+     "box_2d": [
+      78,
+      831,
+      89,
+      935
+     ],
+     "page": 1
+    }
+   },
+   "period_start": {
+    "value": "Dec 1, 2026",
+    "citation": {
+     "quote": "Dec 1, 2026",
+     "box_2d": [
+      173,
+      375,
+      185,
+      454
+     ],
+     "page": 1
+    }
+   },
+   "period_end": {
+    "value": "Dec 31, 2026",
+    "citation": {
+     "quote": "Dec 31, 2026",
+     "box_2d": [
+      173,
+      471,
+      185,
+      558
+     ],
+     "page": 1
+    }
+   },
+   "line_items": [
+    {
+     "description": "Fiber 500 Internet Plan",
+     "quantity": 1,
+     "rate": 79.99,
+     "rate_unit": "$79.99/mo",
+     "rate_per": 1,
+     "amount": 79.99,
+     "kind": "fixed",
+     "citation": {
+      "quote": "Fiber 500 Internet Plan 1 $79.99/mo $79.99",
+      "box_2d": [
+       303,
+       74,
+       315,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-3-li-0"
+    },
+    {
+     "description": "Wi-Fi Equipment Rental",
+     "quantity": 1,
+     "rate": 12,
+     "rate_unit": "$12.00/mo",
+     "rate_per": 1,
+     "amount": 12,
+     "kind": "fee",
+     "citation": {
+      "quote": "Wi-Fi Equipment Rental 1 $12.00/mo $12.00",
+      "box_2d": [
+       328,
+       74,
+       340,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-3-li-1"
+    },
+    {
+     "description": "Network Enhancement Fee",
+     "quantity": 1,
+     "rate": 4.99,
+     "rate_unit": "$4.99/mo",
+     "rate_per": 1,
+     "amount": 4.99,
+     "kind": "fee",
+     "citation": {
+      "quote": "Network Enhancement Fee 1 $4.99/mo $4.99",
+      "box_2d": [
+       354,
+       74,
+       366,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-3-li-2"
+    },
+    {
+     "description": "Paper Statement Fee",
+     "quantity": 1,
+     "rate": 2.5,
+     "rate_unit": "$2.50/mo",
+     "rate_per": 1,
+     "amount": 2.5,
+     "kind": "fee",
+     "citation": {
+      "quote": "Paper Statement Fee 1 $2.50/mo $2.50",
+      "box_2d": [
+       379,
+       74,
+       391,
+       925
+      ],
+      "page": 1
+     },
+     "id": "bill-3-li-3"
+    }
+   ],
+   "total_due": {
+    "value": 99.48,
+    "citation": {
+     "quote": "$99.48",
+     "box_2d": [
+      168,
+      670,
+      194,
+      782
+     ],
+     "page": 1
+    }
+   },
+   "previous_bill_total": {
+    "value": 86.98,
+    "citation": {
+     "quote": "$86.98",
+     "box_2d": [
+      208,
+      501,
+      220,
+      546
+     ],
+     "page": 1
+    }
+   },
+   "due_date": {
+    "value": "December 22, 2026",
+    "citation": {
+     "quote": "December 22, 2026",
+     "box_2d": [
+      200,
+      740,
+      211,
+      870
+     ],
+     "page": 1
+    }
+   },
+   "history": [
+    {
+     "label": "Jul 2026",
+     "value": 86.98
+    },
+    {
+     "label": "Aug 2026",
+     "value": 86.98
+    },
+    {
+     "label": "Sep 2026",
+     "value": 86.98
+    },
+    {
+     "label": "Oct 2026",
+     "value": 86.98
+    },
+    {
+     "label": "Nov 2026",
+     "value": 86.98
+    },
+    {
+     "label": "Dec 2026",
+     "value": 99.48
+    }
+   ],
+   "history_citation": {
+    "quote": "Billing History (amount due)",
+    "box_2d": [
+     447,
+     64,
+     604,
+     914
+    ],
+    "page": 1
+   },
+   "notices": [
+    {
+     "text": "Your 12-month promotional price of $69.99 for Fiber 500 ended on November 30, 2026. The regular price of $79.99 applies starting with this statement. Last month's total was $86.98.",
+     "citation": {
+      "quote": "Notice: Your 12-month promotional price of $69.99 for Fiber 500 ended on November 30, 2026. The regular price of $79.99 applies starting with this statement. Last month's total was $86.98.",
+      "box_2d": [
+       648,
+       84,
+       677,
+       898
+      ],
+      "page": 1
+     }
+    }
+   ],
+   "id": "bill-3",
+   "doc_index": 3,
+   "source_name": "internet-bill.pdf"
+  }
+ ],
+ "plan": {
+  "headline": "Reduce winter usage spikes and eliminate unnecessary fees to save up to $228.56 next month.",
+  "summary": "Your December bills show significant usage increases in electricity, gas, and water, likely due to seasonal changes or potential leaks. Additionally, your internet promotional rate has ended, and you are paying for avoidable equipment and paper fees.",
+  "actions": [
+   {
+    "title": "Reduce electricity usage to previous levels",
+    "bill_id": "bill-0",
+    "calc_id": "calc-1",
+    "why": "Your electricity use jumped by over 50% this month, from 1,210 kWh to 1,842 kWh.",
+    "how": "Check for high-energy appliances running more than usual. While winter weather can increase heating needs, ensure your thermostat is set efficiently and unused lights or electronics are turned off.",
+    "effort": "medium",
+    "claimed_monthly_savings": 121.27,
+    "evidence": [
+     "Your electricity use this period was 1,842 kWh, compared with 1,210 kWh last period."
+    ]
+   },
+   {
+    "title": "Optimize gas heating efficiency",
+    "bill_id": "bill-1",
+    "calc_id": "calc-3",
+    "why": "Gas usage increased significantly from 44 therms last month to 78 therms this month.",
+    "how": "Follow the provider's tip to use a programmable thermostat and seal windows to prevent heat loss. If the increase seems unexplained by weather, consider having a licensed professional check your heating system.",
+    "effort": "medium",
+    "claimed_monthly_savings": 54.19,
+    "evidence": [
+     "Heating season tip: a programmable thermostat and sealed windows can reduce gas use. Last period you used 44 therms."
+    ]
+   },
+   {
+    "title": "Investigate potential water leaks",
+    "bill_id": "bill-2",
+    "calc_id": "calc-2",
+    "why": "Your water usage spiked from 6,200 to 9,400 gallons, which the utility notes may indicate a leak.",
+    "how": "Check toilets, faucets, and outdoor pipes for continuous leaks. The utility suggests that this level of increase is unusual and warrants investigation.",
+    "effort": "involved",
+    "claimed_monthly_savings": 38.4,
+    "evidence": [
+     "Your water use rose to 9,400 gallons this period from 6,200 gallons last period. Continuous use can indicate a leak."
+    ]
+   },
+   {
+    "title": "Eliminate Wi-Fi equipment rental fees",
+    "bill_id": "bill-3",
+    "calc_id": "calc-4",
+    "why": "You are currently paying a recurring $12.00 monthly fee to rent Wi-Fi equipment from your internet provider.",
+    "how": "Purchase a compatible Wi-Fi router and return the rental unit to Bluebonnet Fiber to remove this charge from your bill.",
+    "effort": "medium",
+    "claimed_monthly_savings": 12,
+    "evidence": [
+     "Wi-Fi Equipment Rental 1 $12.00/mo $12.00"
+    ]
+   },
+   {
+    "title": "Switch to paperless billing",
+    "bill_id": "bill-3",
+    "calc_id": "calc-5",
+    "why": "The provider charges a $2.50 fee for sending a physical paper statement each month.",
+    "how": "Log into your Bluebonnet Fiber account online and opt into paperless billing to eliminate the Paper Statement Fee.",
+    "effort": "easy",
+    "claimed_monthly_savings": 2.5,
+    "evidence": [
+     "Paper Statement Fee 1 $2.50/mo $2.50"
+    ]
+   }
+  ],
+  "calculations": [
+   {
+    "calc_id": "calc-1",
+    "args": {
+     "target_usage": 1210,
+     "bill_id": "bill-0",
+     "action_type": "reduce_usage_to"
+    },
+    "bill_id": "bill-0",
+    "action_type": "reduce_usage_to",
+    "target_usage": 1210,
+    "current_usage": 1842,
+    "unit": "kWh",
+    "monthly_savings": 121.27,
+    "annual_savings": 1455.27,
+    "steps": [
+     "Reduce usage from 1,842 to 1,210 kWh (cut 632 kWh)",
+     "Energy Charge: 632 \u00f7 1 \u00d7 $0.1184 = $74.83",
+     "Fuel Cost Adjustment: 632 \u00f7 1 \u00d7 $0.021 = $13.27",
+     "Delivery Charge: 632 \u00f7 1 \u00d7 $0.0412 = $26.04",
+     "Add sales tax: $114.14 \u00d7 1.0625 = $121.27",
+     "Estimated monthly savings: $121.27"
+    ],
+    "citations": [
+     {
+      "quote": "1,842",
+      "box_2d": [
+       338,
+       889,
+       350,
+       925
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Energy Charge 1,842 kWh $0.11840/kWh $218.09",
+      "box_2d": [
+       451,
+       74,
+       463,
+       925
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Fuel Cost Adjustment 1,842 kWh $0.02100/kWh $38.68",
+      "box_2d": [
+       476,
+       74,
+       489,
+       925
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Delivery Charge 1,842 kWh $0.04120/kWh $75.89",
+      "box_2d": [
+       502,
+       74,
+       514,
+       925
+      ],
+      "page": 1
+     }
+    ],
+    "baselines": {
+     "usage": 1842,
+     "previous": 1210,
+     "median_prior": 1040
+    }
+   },
+   {
+    "calc_id": "calc-2",
+    "args": {
+     "bill_id": "bill-2",
+     "target_usage": 6200,
+     "action_type": "reduce_usage_to"
+    },
+    "bill_id": "bill-2",
+    "action_type": "reduce_usage_to",
+    "target_usage": 6200,
+    "current_usage": 9400,
+    "unit": "gallons",
+    "monthly_savings": 38.4,
+    "annual_savings": 460.8,
+    "steps": [
+     "Reduce usage from 9,400 to 6,200 gallons (cut 3,200 gallons)",
+     "Tiered charges now: $50.42; at 6,200 gallons: $28.66 (tiers fill in printed order)",
+     "Tiered savings: $50.42 \u2212 $28.66 = $21.76",
+     "Wastewater Charge: 3,200 \u00f7 1,000 \u00d7 $5.2 = $16.64",
+     "Estimated monthly savings: $38.40"
+    ],
+    "citations": [
+     {
+      "quote": "9,400",
+      "box_2d": [
+       337,
+       665,
+       352,
+       698
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Water Tier 1 (first 5,000 gal) 5,000 gal $4.10 per 1,000 gal $20.50",
+      "box_2d": [
+       427,
+       127,
+       458,
+       878
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Water Tier 2 (over 5,000 gal) 4,400 gal $6.80 per 1,000 gal $29.92",
+      "box_2d": [
+       449,
+       126,
+       480,
+       878
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Wastewater Charge 9,400 gal $5.20 per 1,000 gal $48.88",
+      "box_2d": [
+       472,
+       125,
+       503,
+       878
+      ],
+      "page": 1
+     }
+    ],
+    "baselines": {
+     "usage": 9400,
+     "previous": 6200,
+     "median_prior": 6800
+    }
+   },
+   {
+    "calc_id": "calc-3",
+    "args": {
+     "bill_id": "bill-1",
+     "action_type": "reduce_usage_to",
+     "target_usage": 44
+    },
+    "bill_id": "bill-1",
+    "action_type": "reduce_usage_to",
+    "target_usage": 44,
+    "current_usage": 78,
+    "unit": "therms",
+    "monthly_savings": 54.19,
+    "annual_savings": 650.25,
+    "steps": [
+     "Reduce usage from 78 to 44 therms (cut 34 therms)",
+     "Gas Supply Charge: 34 \u00f7 1 \u00d7 $1.084 = $36.86",
+     "Distribution Charge: 34 \u00f7 1 \u00d7 $0.416 = $14.14",
+     "Add sales tax: $51.00 \u00d7 1.0625 = $54.19",
+     "Estimated monthly savings: $54.19"
+    ],
+    "citations": [
+     {
+      "quote": "78",
+      "box_2d": [
+       341,
+       909,
+       353,
+       925
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Gas Supply Charge 78 therms $1.0840/therm $84.55",
+      "box_2d": [
+       454,
+       74,
+       467,
+       925
+      ],
+      "page": 1
+     },
+     {
+      "quote": "Distribution Charge 78 therms $0.4160/therm $32.45",
+      "box_2d": [
+       480,
+       74,
+       493,
+       925
+      ],
+      "page": 1
+     }
+    ],
+    "baselines": {
+     "usage": 78,
+     "previous": 44,
+     "median_prior": 9
+    }
+   },
+   {
+    "calc_id": "calc-4",
+    "args": {
+     "bill_id": "bill-3",
+     "action_type": "remove_line_item",
+     "line_item_id": "bill-3-li-1"
+    },
+    "bill_id": "bill-3",
+    "action_type": "remove_line_item",
+    "line_item_id": "bill-3-li-1",
+    "description": "Wi-Fi Equipment Rental",
+    "monthly_savings": 12,
+    "annual_savings": 144,
+    "steps": [
+     "Remove \"Wi-Fi Equipment Rental\": $12.00 per month"
+    ],
+    "citations": [
+     {
+      "quote": "Wi-Fi Equipment Rental 1 $12.00/mo $12.00",
+      "box_2d": [
+       328,
+       74,
+       340,
+       925
+      ],
+      "page": 1
+     }
+    ]
+   },
+   {
+    "calc_id": "calc-5",
+    "args": {
+     "line_item_id": "bill-3-li-3",
+     "action_type": "remove_line_item",
+     "bill_id": "bill-3"
+    },
+    "bill_id": "bill-3",
+    "action_type": "remove_line_item",
+    "line_item_id": "bill-3-li-3",
+    "description": "Paper Statement Fee",
+    "monthly_savings": 2.5,
+    "annual_savings": 30,
+    "steps": [
+     "Remove \"Paper Statement Fee\": $2.50 per month"
+    ],
+    "citations": [
+     {
+      "quote": "Paper Statement Fee 1 $2.50/mo $2.50",
+      "box_2d": [
+       379,
+       74,
+       391,
+       925
+      ],
+      "page": 1
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1d2433; width: 8.5in; height: 11in; position: relative; }
+.page { padding: 0.45in 0.55in; height: 11in; position: relative; }
+.banner { position: absolute; top: 0; left: 0; right: 0; background: #fff4d6; color: #8a5a00; font-size: 10px; text-align: center; padding: 4px; letter-spacing: .5px; font-weight: bold; border-bottom: 1px solid #f0d99a; }
+.hdr { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 14px; padding-bottom: 12px; border-bottom: 4px solid var(--brand); }
+.logo { display: flex; gap: 10px; align-items: center; }
+.mark { width: 46px; height: 46px; border-radius: 10px; background: var(--brand); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 20px; }
+.co { font-size: 22px; font-weight: bold; color: var(--brand); }
+.sub { font-size: 11px; color: #5b6475; }
+.stmt { text-align: right; font-size: 12px; line-height: 1.5; }
+.stmt b { font-size: 15px; }
+.cols { display: flex; gap: 18px; margin-top: 16px; }
+.box { border: 1px solid #d6dbe5; border-radius: 8px; padding: 10px 12px; font-size: 12px; line-height: 1.55; flex: 1; }
+.box h3 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--brand); }
+.due { background: var(--brand); color: white; border-radius: 8px; padding: 12px 14px; width: 230px; }
+.due .lbl { font-size: 11px; opacity: .9; text-transform: uppercase; }
+.due .amt { font-size: 30px; font-weight: bold; margin: 2px 0; }
+.due .d { font-size: 12px; }
+h2 { font-size: 14px; margin: 20px 0 6px; color: var(--brand); }
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th { text-align: left; background: #eef1f6; padding: 6px 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .4px; }
+td { padding: 6px 8px; border-bottom: 1px solid #e4e8ef; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: bold; font-size: 13.5px; border-top: 2px solid var(--brand); background: #f7f9fc; }
+tr.sub td { font-weight: bold; }
+.hist { display: flex; align-items: flex-end; gap: 14px; height: 130px; padding: 6px 10px 0; border-bottom: 1px solid #ccd3df; }
+.hb { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.hb .bar { width: 60%; background: #b9c4d6; border-radius: 3px 3px 0 0; }
+.hb.cur .bar { background: var(--brand); }
+.hb .v { font-size: 10.5px; margin-bottom: 2px; }
+.hlabels { display: flex; gap: 14px; padding: 3px 10px 0; }
+.hlabels div { flex: 1; text-align: center; font-size: 10.5px; color: #4b5567; }
+.note { font-size: 11px; color: #4b5567; margin-top: 8px; line-height: 1.5; }
+.foot { position: absolute; bottom: 0.35in; left: 0.55in; right: 0.55in; font-size: 9.5px; color: #7a8294; border-top: 1px solid #e4e8ef; padding-top: 6px; display: flex; justify-content: space-between; }
+.msg { margin-top: 14px; background: #f7f9fc; border-left: 4px solid var(--brand); padding: 8px 12px; font-size: 11.5px; line-height: 1.5; }
+ :root{--brand:#6d28d9;}</style></head><body><div class="page"><div class="banner">SAMPLE — FICTIONAL BILL FOR DEMO PURPOSES · Not a real utility, customer, or account</div>
+<div class="hdr"><div class="logo"><div class="mark">BF</div><div><div class="co">Bluebonnet Fiber</div><div class="sub">1200 Barton Springs Road · Austin, TX 78704 · 1-877-555-0190 · bluebonnetfiber.example</div></div></div>
+<div class="stmt"><b>INTERNET SERVICE BILL</b><br>Statement Date: December 1, 2026<br>Account Number: BF-6602319</div></div>
+<div class="cols">
+<div class="box"><h3>Billed To</h3>Jordan Harper<br>1842 Maple Ridge Drive<br>Austin, TX 78745</div>
+<div class="box"><h3>Service Period</h3>Dec 1, 2026 – Dec 31, 2026<br>Plan: Fiber 500 (500 Mbps)<br>Last Month's Total: $86.98</div>
+<div class="due"><div class="lbl">Amount Due</div><div class="amt">$99.48</div><div class="d">Due Date: December 22, 2026</div></div>
+</div>
+<h2>Monthly Charges</h2>
+<table><tr><th>Description</th><th class="n">Quantity</th><th class="n">Rate</th><th class="n">Amount</th></tr>
+<tr><td>Fiber 500 Internet Plan</td><td class="n">1</td><td class="n">$79.99/mo</td><td class="n">$79.99</td></tr>
+<tr><td>Wi-Fi Equipment Rental</td><td class="n">1</td><td class="n">$12.00/mo</td><td class="n">$12.00</td></tr>
+<tr><td>Network Enhancement Fee</td><td class="n">1</td><td class="n">$4.99/mo</td><td class="n">$4.99</td></tr>
+<tr><td>Paper Statement Fee</td><td class="n">1</td><td class="n">$2.50/mo</td><td class="n">$2.50</td></tr>
+<tr class="total"><td>Total Amount Due</td><td></td><td></td><td class="n">$99.48</td></tr></table>
+<h2>Billing History (amount due)</h2>
+<div class="hist"><div class="hb "><div class="v">86.98</div><div class="bar" style="height:83px"></div></div><div class="hb "><div class="v">86.98</div><div class="bar" style="height:83px"></div></div><div class="hb "><div class="v">86.98</div><div class="bar" style="height:83px"></div></div><div class="hb "><div class="v">86.98</div><div class="bar" style="height:83px"></div></div><div class="hb "><div class="v">86.98</div><div class="bar" style="height:83px"></div></div><div class="hb cur"><div class="v">99.48</div><div class="bar" style="height:95px"></div></div></div>
+  <div class="hlabels"><div>Jul 2026</div><div>Aug 2026</div><div>Sep 2026</div><div>Oct 2026</div><div>Nov 2026</div><div>Dec 2026</div></div>
+  <div class="note">Monthly totals in dollars. The rightmost bar is the current billing period.</div>
+<div class="msg">Notice: Your 12-month promotional price of $69.99 for Fiber 500 ended on November 30, 2026. The regular price of $79.99 applies starting with this statement. Last month's total was $86.98.</div>
+<div class="foot"><span>Bluebonnet Fiber · SAMPLE document generated for the BillWise demo</span><span>Page 1 of 1</span></div></div></body></html>

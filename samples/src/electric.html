@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1d2433; width: 8.5in; height: 11in; position: relative; }
+.page { padding: 0.45in 0.55in; height: 11in; position: relative; }
+.banner { position: absolute; top: 0; left: 0; right: 0; background: #fff4d6; color: #8a5a00; font-size: 10px; text-align: center; padding: 4px; letter-spacing: .5px; font-weight: bold; border-bottom: 1px solid #f0d99a; }
+.hdr { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 14px; padding-bottom: 12px; border-bottom: 4px solid var(--brand); }
+.logo { display: flex; gap: 10px; align-items: center; }
+.mark { width: 46px; height: 46px; border-radius: 10px; background: var(--brand); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 20px; }
+.co { font-size: 22px; font-weight: bold; color: var(--brand); }
+.sub { font-size: 11px; color: #5b6475; }
+.stmt { text-align: right; font-size: 12px; line-height: 1.5; }
+.stmt b { font-size: 15px; }
+.cols { display: flex; gap: 18px; margin-top: 16px; }
+.box { border: 1px solid #d6dbe5; border-radius: 8px; padding: 10px 12px; font-size: 12px; line-height: 1.55; flex: 1; }
+.box h3 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--brand); }
+.due { background: var(--brand); color: white; border-radius: 8px; padding: 12px 14px; width: 230px; }
+.due .lbl { font-size: 11px; opacity: .9; text-transform: uppercase; }
+.due .amt { font-size: 30px; font-weight: bold; margin: 2px 0; }
+.due .d { font-size: 12px; }
+h2 { font-size: 14px; margin: 20px 0 6px; color: var(--brand); }
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th { text-align: left; background: #eef1f6; padding: 6px 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .4px; }
+td { padding: 6px 8px; border-bottom: 1px solid #e4e8ef; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: bold; font-size: 13.5px; border-top: 2px solid var(--brand); background: #f7f9fc; }
+tr.sub td { font-weight: bold; }
+.hist { display: flex; align-items: flex-end; gap: 14px; height: 130px; padding: 6px 10px 0; border-bottom: 1px solid #ccd3df; }
+.hb { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.hb .bar { width: 60%; background: #b9c4d6; border-radius: 3px 3px 0 0; }
+.hb.cur .bar { background: var(--brand); }
+.hb .v { font-size: 10.5px; margin-bottom: 2px; }
+.hlabels { display: flex; gap: 14px; padding: 3px 10px 0; }
+.hlabels div { flex: 1; text-align: center; font-size: 10.5px; color: #4b5567; }
+.note { font-size: 11px; color: #4b5567; margin-top: 8px; line-height: 1.5; }
+.foot { position: absolute; bottom: 0.35in; left: 0.55in; right: 0.55in; font-size: 9.5px; color: #7a8294; border-top: 1px solid #e4e8ef; padding-top: 6px; display: flex; justify-content: space-between; }
+.msg { margin-top: 14px; background: #f7f9fc; border-left: 4px solid var(--brand); padding: 8px 12px; font-size: 11.5px; line-height: 1.5; }
+ :root{--brand:#c2410c;}</style></head><body><div class="page"><div class="banner">SAMPLE — FICTIONAL BILL FOR DEMO PURPOSES · Not a real utility, customer, or account</div>
+<div class="hdr"><div class="logo"><div class="mark">LS</div><div><div class="co">Lone Star Electric Cooperative</div><div class="sub">P.O. Box 1840 · Austin, TX 78767 · 1-800-555-0142 · lonestarelectric.example</div></div></div>
+<div class="stmt"><b>ELECTRIC BILL</b><br>Statement Date: December 21, 2026<br>Account Number: 4481-2093-77</div></div>
+<div class="cols">
+<div class="box"><h3>Service For</h3>Jordan Harper<br>1842 Maple Ridge Drive<br>Austin, TX 78745</div>
+<div class="box"><h3>Billing Period</h3>Nov 18, 2026 – Dec 17, 2026 (30 days)<br>Meter Number: E-77421<br>Rate Schedule: Residential Service (RS)</div>
+<div class="due"><div class="lbl">Amount Due</div><div class="amt">$366.73</div><div class="d">Due Date: January 12, 2027</div></div>
+</div>
+<h2>Meter Read</h2>
+<table><tr><th>Meter</th><th>Previous Read</th><th>Current Read</th><th class="n">Multiplier</th><th class="n">kWh Used</th></tr>
+<tr><td>E-77421</td><td>48,210 (Nov 18)</td><td>50,052 (Dec 17)</td><td class="n">1</td><td class="n">1,842</td></tr></table>
+<h2>Current Charges</h2>
+<table><tr><th>Description</th><th class="n">Usage</th><th class="n">Rate</th><th class="n">Amount</th></tr>
+<tr><td>Customer Charge</td><td class="n"></td><td class="n"></td><td class="n">$12.50</td></tr>
+<tr><td>Energy Charge</td><td class="n">1,842 kWh</td><td class="n">$0.11840/kWh</td><td class="n">$218.09</td></tr>
+<tr><td>Fuel Cost Adjustment</td><td class="n">1,842 kWh</td><td class="n">$0.02100/kWh</td><td class="n">$38.68</td></tr>
+<tr><td>Delivery Charge</td><td class="n">1,842 kWh</td><td class="n">$0.04120/kWh</td><td class="n">$75.89</td></tr>
+<tr class="sub"><td>Subtotal</td><td></td><td></td><td class="n">$345.16</td></tr>
+<tr><td>City and State Sales Tax (6.25%)</td><td class="n"></td><td class="n"></td><td class="n">$21.57</td></tr>
+<tr class="total"><td>Total Amount Due</td><td></td><td></td><td class="n">$366.73</td></tr></table>
+<h2>Electric Usage History (kWh)</h2>
+<div class="hist"><div class="hb "><div class="v">980</div><div class="bar" style="height:51px"></div></div><div class="hb "><div class="v">1,120</div><div class="bar" style="height:58px"></div></div><div class="hb "><div class="v">1,040</div><div class="bar" style="height:54px"></div></div><div class="hb "><div class="v">890</div><div class="bar" style="height:46px"></div></div><div class="hb "><div class="v">1,210</div><div class="bar" style="height:62px"></div></div><div class="hb cur"><div class="v">1,842</div><div class="bar" style="height:95px"></div></div></div>
+  <div class="hlabels"><div>Jul 2026</div><div>Aug 2026</div><div>Sep 2026</div><div>Oct 2026</div><div>Nov 2026</div><div>Dec 2026</div></div>
+  <div class="note">Usage history in kWh. The rightmost bar is the current billing period.</div>
+<div class="msg">Your electricity use this period was 1,842 kWh, compared with 1,210 kWh last period. Questions? Call member services at 1-800-555-0142.</div>
+<div class="foot"><span>Lone Star Electric Cooperative · SAMPLE document generated for the BillWise demo</span><span>Page 1 of 1</span></div></div></body></html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BillWise — cited savings plans from your household bills</title>
+<meta name="description" content="BillWise uses Gemini to read US household bills and turn them into a monthly savings plan where every number is traced to the line it came from and checked by code.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f6b4f'/><path d='M20 14h24v36l-6-4-6 4-6-4-6 4z' fill='white'/><path d='M26 24h12M26 31h12M26 38h8' stroke='%230f6b4f' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/"><span class="logo">B</span> BillWise</a>
+    <nav><a href="#how">How it works</a><a href="https://github.com/MichaelOG-pow/billwise" target="_blank" rel="noopener">GitHub</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="start" class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Gemini-powered bill analyst</p>
+      <h1>Know exactly why your bills went up, and what to do about it.</h1>
+      <p class="lead">Upload your utility bills and receipts as PDFs or photos. BillWise reads them with Gemini, finds unusual jumps, and builds a monthly savings plan where <strong>every number links back to the line on the bill it came from</strong> and <strong>every calculation is redone in code</strong>.</p>
+      <ul class="ticks">
+        <li>Citations with highlighted regions on the original document</li>
+        <li>Month-over-month anomaly detection</li>
+        <li>“Check my math” verifier flags disagreements</li>
+        <li>Downloadable savings plan (PDF)</li>
+      </ul>
+    </div>
+    <div class="panel" id="picker">
+      <h2>Try it with sample bills</h2>
+      <p class="muted small">Fictional US household: Jordan Harper, 1842 Maple Ridge Drive, Austin, TX. All figures in USD.</p>
+      <div id="samples" class="samples"></div>
+      <div class="divider"><span>or upload your own</span></div>
+      <label class="drop" id="drop">
+        <input type="file" id="files" accept="application/pdf,image/png,image/jpeg,image/webp" multiple hidden>
+        <strong>Drop PDFs or photos here</strong>
+        <span class="muted small">Up to 4 files, 8 MB each · PDF, PNG, JPEG, WebP</span>
+      </label>
+      <ul id="filelist" class="filelist"></ul>
+      <button id="analyze" class="btn primary" disabled>Analyze bills</button>
+      <p id="error" class="error" hidden></p>
+      <p class="muted tiny">Demo limits: 6 analyses per hour per visitor. Documents are processed in memory and are not stored.</p>
+    </div>
+  </section>
+
+  <section id="progress" class="progress" hidden>
+    <div class="panel">
+      <h2>Analyzing your bills with Gemini…</h2>
+      <ol class="steps">
+        <li data-step="extract"><span></span>Reading each bill with Gemini (structured extraction + citations)</li>
+        <li data-step="verify"><span></span>Checking the math in code and looking for anomalies</li>
+        <li data-step="plan"><span></span>Planning savings with Gemini function calling</li>
+        <li data-step="check"><span></span>Recomputing every savings figure (“check my math”)</li>
+      </ol>
+      <p class="muted small" id="elapsed">0s elapsed · usually takes 1–2 minutes for four bills</p>
+    </div>
+  </section>
+
+  <section id="results" hidden>
+    <div class="results-head">
+      <div>
+        <p class="eyebrow">Your savings plan</p>
+        <h2 id="headline"></h2>
+        <p id="summary" class="lead small-lead"></p>
+      </div>
+      <div class="head-actions">
+        <a id="download" class="btn primary" href="#" download>Download plan (PDF)</a>
+        <button id="restart" class="btn">Analyze other bills</button>
+      </div>
+    </div>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="results-grid">
+      <div class="viewer-col">
+        <div class="doc-tabs" id="doctabs"></div>
+        <div class="viewer" id="viewer">
+          <div class="page-wrap" id="pagewrap">
+            <canvas id="pagecanvas"></canvas>
+            <img id="pageimg" alt="Uploaded bill" hidden>
+            <div id="boxes"></div>
+          </div>
+        </div>
+        <p class="muted tiny" id="viewhint">Click any citation chip to highlight where it appears on the bill.</p>
+      </div>
+      <div class="detail-col">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="plan">Savings plan</button>
+          <button class="tab" data-tab="bills">Extracted bills</button>
+          <button class="tab" data-tab="checks">Check my math</button>
+          <button class="tab" data-tab="trace">Gemini calls</button>
+        </div>
+        <div id="tab-plan" class="tabpane"></div>
+        <div id="tab-bills" class="tabpane" hidden></div>
+        <div id="tab-checks" class="tabpane" hidden></div>
+        <div id="tab-trace" class="tabpane" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <h2>How BillWise uses Gemini at runtime</h2>
+    <div class="how-grid">
+      <div class="card"><div class="num">1</div><h3>Read</h3><p>Each PDF or photo goes to Gemini with a JSON schema. Gemini returns the provider, period, usage, rates, fees, totals, and usage history, and for every value a citation: the exact printed quote and a bounding box on the page.</p></div>
+      <div class="card"><div class="num">2</div><h3>Check</h3><p>Code recomputes quantity × rate for each line, taxes, subtotals, totals, and meter readings, and compares them with what is printed. Month-over-month changes are computed from the usage history.</p></div>
+      <div class="card"><div class="num">3</div><h3>Plan</h3><p>Gemini acts as a planner and calls a <code>calculate_savings</code> function. The function computes each action's savings deterministically and returns the step-by-step math, so the model never has to do arithmetic itself.</p></div>
+      <div class="card"><div class="num">4</div><h3>Verify</h3><p>A final “check my math” pass recomputes every action independently and compares it with the figure in Gemini's plan, flagging any disagreement before you download the plan.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="wrap">BillWise · Built for the Gemini API New Year Hackathon · Sample bills are fictional · Estimates only, not financial advice.</div></footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

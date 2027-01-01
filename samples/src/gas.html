@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #1d2433; width: 8.5in; height: 11in; position: relative; }
+.page { padding: 0.45in 0.55in; height: 11in; position: relative; }
+.banner { position: absolute; top: 0; left: 0; right: 0; background: #fff4d6; color: #8a5a00; font-size: 10px; text-align: center; padding: 4px; letter-spacing: .5px; font-weight: bold; border-bottom: 1px solid #f0d99a; }
+.hdr { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 14px; padding-bottom: 12px; border-bottom: 4px solid var(--brand); }
+.logo { display: flex; gap: 10px; align-items: center; }
+.mark { width: 46px; height: 46px; border-radius: 10px; background: var(--brand); color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 20px; }
+.co { font-size: 22px; font-weight: bold; color: var(--brand); }
+.sub { font-size: 11px; color: #5b6475; }
+.stmt { text-align: right; font-size: 12px; line-height: 1.5; }
+.stmt b { font-size: 15px; }
+.cols { display: flex; gap: 18px; margin-top: 16px; }
+.box { border: 1px solid #d6dbe5; border-radius: 8px; padding: 10px 12px; font-size: 12px; line-height: 1.55; flex: 1; }
+.box h3 { margin: 0 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .6px; color: var(--brand); }
+.due { background: var(--brand); color: white; border-radius: 8px; padding: 12px 14px; width: 230px; }
+.due .lbl { font-size: 11px; opacity: .9; text-transform: uppercase; }
+.due .amt { font-size: 30px; font-weight: bold; margin: 2px 0; }
+.due .d { font-size: 12px; }
+h2 { font-size: 14px; margin: 20px 0 6px; color: var(--brand); }
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th { text-align: left; background: #eef1f6; padding: 6px 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .4px; }
+td { padding: 6px 8px; border-bottom: 1px solid #e4e8ef; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: bold; font-size: 13.5px; border-top: 2px solid var(--brand); background: #f7f9fc; }
+tr.sub td { font-weight: bold; }
+.hist { display: flex; align-items: flex-end; gap: 14px; height: 130px; padding: 6px 10px 0; border-bottom: 1px solid #ccd3df; }
+.hb { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.hb .bar { width: 60%; background: #b9c4d6; border-radius: 3px 3px 0 0; }
+.hb.cur .bar { background: var(--brand); }
+.hb .v { font-size: 10.5px; margin-bottom: 2px; }
+.hlabels { display: flex; gap: 14px; padding: 3px 10px 0; }
+.hlabels div { flex: 1; text-align: center; font-size: 10.5px; color: #4b5567; }
+.note { font-size: 11px; color: #4b5567; margin-top: 8px; line-height: 1.5; }
+.foot { position: absolute; bottom: 0.35in; left: 0.55in; right: 0.55in; font-size: 9.5px; color: #7a8294; border-top: 1px solid #e4e8ef; padding-top: 6px; display: flex; justify-content: space-between; }
+.msg { margin-top: 14px; background: #f7f9fc; border-left: 4px solid var(--brand); padding: 8px 12px; font-size: 11.5px; line-height: 1.5; }
+ :root{--brand:#1d4ed8;}</style></head><body><div class="page"><div class="banner">SAMPLE — FICTIONAL BILL FOR DEMO PURPOSES · Not a real utility, customer, or account</div>
+<div class="hdr"><div class="logo"><div class="mark">PV</div><div><div class="co">Pecan Valley Gas</div><div class="sub">400 Congress Avenue, Suite 900 · Austin, TX 78701 · 1-888-555-0177 · pecanvalleygas.example</div></div></div>
+<div class="stmt"><b>NATURAL GAS STATEMENT</b><br>Statement Date: December 23, 2026<br>Account Number: 77-204518-3</div></div>
+<div class="cols">
+<div class="box"><h3>Customer</h3>Jordan Harper<br>1842 Maple Ridge Drive<br>Austin, TX 78745</div>
+<div class="box"><h3>Service Period</h3>Nov 20, 2026 – Dec 19, 2026 (30 days)<br>Meter: G-30918<br>Previous Balance: $0.00 (paid in full)</div>
+<div class="due"><div class="lbl">Total Due</div><div class="amt">$143.44</div><div class="d">Due Date: January 14, 2027</div></div>
+</div>
+<h2>Gas Usage</h2>
+<table><tr><th>Meter</th><th class="n">Previous Reading</th><th class="n">Current Reading</th><th class="n">CCF</th><th class="n">Therm Factor</th><th class="n">Therms Used</th></tr>
+<tr><td>G-30918</td><td class="n">6,412</td><td class="n">6,487</td><td class="n">75</td><td class="n">1.040</td><td class="n">78</td></tr></table>
+<h2>Charges</h2>
+<table><tr><th>Description</th><th class="n">Quantity</th><th class="n">Rate</th><th class="n">Amount</th></tr>
+<tr><td>Monthly Customer Charge</td><td class="n"></td><td class="n"></td><td class="n">$18.00</td></tr>
+<tr><td>Gas Supply Charge</td><td class="n">78 therms</td><td class="n">$1.0840/therm</td><td class="n">$84.55</td></tr>
+<tr><td>Distribution Charge</td><td class="n">78 therms</td><td class="n">$0.4160/therm</td><td class="n">$32.45</td></tr>
+<tr class="sub"><td>Subtotal</td><td></td><td></td><td class="n">$135.00</td></tr>
+<tr><td>Sales Tax (6.25%)</td><td class="n"></td><td class="n"></td><td class="n">$8.44</td></tr>
+<tr class="total"><td>Total Amount Due</td><td></td><td></td><td class="n">$143.44</td></tr></table>
+<h2>Gas Usage History (therms)</h2>
+<div class="hist"><div class="hb "><div class="v">8</div><div class="bar" style="height:10px"></div></div><div class="hb "><div class="v">7</div><div class="bar" style="height:9px"></div></div><div class="hb "><div class="v">9</div><div class="bar" style="height:11px"></div></div><div class="hb "><div class="v">18</div><div class="bar" style="height:22px"></div></div><div class="hb "><div class="v">44</div><div class="bar" style="height:54px"></div></div><div class="hb cur"><div class="v">78</div><div class="bar" style="height:95px"></div></div></div>
+  <div class="hlabels"><div>Jul 2026</div><div>Aug 2026</div><div>Sep 2026</div><div>Oct 2026</div><div>Nov 2026</div><div>Dec 2026</div></div>
+  <div class="note">Usage history in therms. The rightmost bar is the current billing period.</div>
+<div class="msg">Heating season tip: a programmable thermostat and sealed windows can reduce gas use. Last period you used 44 therms.</div>
+<div class="foot"><span>Pecan Valley Gas · SAMPLE document generated for the BillWise demo</span><span>Page 1 of 1</span></div></div></body></html>
